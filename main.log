@@ -1,0 +1,5 @@
+time: 2025-10-01 12:07:38.859893, name: hello_world, args: ((), {}), result: Hello World
+time: 2025-10-01 12:07:38.859893, name: summator, args: ((2, 2), {}), result: 4
+time: 2025-10-01 12:07:38.860543, name: div, args: ((6, 2), {}), result: 3.0
+time: 2025-10-01 12:07:38.860543, name: summator, args: ((4.3,), {'b': 2.2}), result: 6.5
+time: 2025-10-01 12:07:38.861247, name: summator, args: ((), {'a': 0, 'b': 0}), result: 0
